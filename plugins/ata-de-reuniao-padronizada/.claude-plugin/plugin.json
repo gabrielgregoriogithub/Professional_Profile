@@ -1,0 +1,8 @@
+{
+  "name": "ata-de-reuniao-padronizada",
+  "description": "Transforma anotações soltas de reunião ou call em ata padronizada (título, participantes, decisões, pendências). Use sempre que o usuário colar notas de reunião/call e pedir para organizar, montar a ata, resumir a reunião ou organizar a call, mesmo com pedidos curtos como \"organiza essa reunião\" ou \"monta a ata\". Não use para chamados de suporte, logs, e-mails ou resumos de documentos.",
+  "author": {
+    "name": "Gabriel Gregório",
+    "url": "https://github.com/gabrielgregoriogithub"
+  }
+}

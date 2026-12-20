@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-20T23:17:26.877Z",
+        "reason": "Claude: Inter is the site-wide font in css/system.css (--font-sans) and every existing page loads it; the new AI Skills page follows that system"
+      }
+    ]
+  }
+}

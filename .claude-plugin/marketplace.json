@@ -1,0 +1,15 @@
+{
+  "name": "gabriel-gregorio-skills",
+  "description": "Claude skills by Gabriel Gregório",
+  "owner": {
+    "name": "Gabriel Gregório",
+    "url": "https://github.com/gabrielgregoriogithub"
+  },
+  "plugins": [
+    {
+      "name": "ata-de-reuniao-padronizada",
+      "source": "./plugins/ata-de-reuniao-padronizada",
+      "description": "Transforma anotações soltas de reunião ou call em ata padronizada: título, participantes, decisões e pendências."
+    }
+  ]
+}
